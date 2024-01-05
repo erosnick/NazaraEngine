@@ -22,7 +22,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [macOS-latest]
-        arch: [x86_64]
+        arch: [x86_64, arm64]
         confs:
         - { mode: debug }
         - { mode: debug, config: --asan=y }
